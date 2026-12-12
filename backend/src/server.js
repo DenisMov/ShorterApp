@@ -49,8 +49,9 @@ const server = http.createServer((req, res) => {
 
         if (originalUrl) {
             res.writeHead(302, { 'Location': originalUrl });
+            return res.end();
         }
-        return res.end();
+        
     }
 
 

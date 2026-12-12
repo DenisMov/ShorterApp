@@ -1,9 +1,11 @@
 const { Pool } = require('pg');
+
 const pool = new Pool({
-    host: 'db',          // Docker Compose service name
-    port: 5432,
-    user: 'username',
-    password: 'password',
+    host: '127.0.0.1',
+    port: 13000,
+    user: 'postgres',
+    password: '123',
     database: 'url_shorter'
 });
+
 module.exports = pool;
